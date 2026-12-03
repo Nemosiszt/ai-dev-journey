@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Details</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      color: #fff;
+      font-family: sans-serif;
+    }
+
+    main {
+      width: 400px;
+      max-width: 100%;
+    }
+
+    .photos {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 1.5rem;
+    }
+
+    .photos div {
+      width: 100px;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      background: #94a3b8;
+      color: #0f172a;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    ul {
+      margin: 0 0 1.25rem;
+      padding-left: 1.25rem;
+      line-height: 1.7;
+    }
+
+    ul ul {
+      margin: 0.15rem 0 0.15rem;
+    }
+
+    button {
+      padding: 0.4rem 0.75rem;
+      border: none;
+      border-radius: 8px;
+      background: #22c55e;
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="photos">
+      <div>1</div>
+      <div>2</div>
+      <div>3</div>
+    </div>
+    <ul>
+      <li>Location: Mandaue</li>
+      <li>Pet Friendly: Yes</li>
+      <li>Maximum Persons: 2</li>
+      <li>Own Meter
+        <ul>
+          <li>Electric: Yes</li>
+          <li>Water: Yes</li>
+        </ul>
+      </li>
+      <li>Parking Lot: Available</li>
+      <li>Width: 100 Sqm</li>
+      <li>Height: 100 Sqm</li>
+    </ul>
+    <button type="button">Called Host</button>
+  </main>
+</body>
+</html>

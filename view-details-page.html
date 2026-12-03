@@ -15,14 +15,19 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      padding: 1.25rem;
       background: #0f172a;
       color: #fff;
       font-family: sans-serif;
     }
 
-    main {
-      width: 400px;
-      max-width: 100%;
+    .card {
+      width: 100%;
+      max-width: 400px;
+      padding: 24px;
+      border-radius: 16px;
+      background: #1e293b;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
     }
 
     .photos {
@@ -33,62 +38,97 @@
     }
 
     .photos div {
-      width: 100px;
-      height: 100px;
+      flex: 1 1 100px;
+      max-width: 100px;
+      aspect-ratio: 1;
       display: flex;
       align-items: center;
       justify-content: center;
       border-radius: 12px;
-      background: #94a3b8;
+      background: linear-gradient(145deg, #e2e8f0, #64748b);
       color: #0f172a;
       font-size: 1.25rem;
       font-weight: 700;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    ul {
-      margin: 0 0 1.25rem;
-      padding-left: 1.25rem;
-      line-height: 1.7;
+    .photos div:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 22px rgba(0, 0, 0, 0.28);
     }
 
-    ul ul {
-      margin: 0.15rem 0 0.15rem;
+    .details {
+      margin-bottom: 1.5rem;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .row span:first-child {
+      color: #cbd5e1;
+    }
+
+    .row span:last-child {
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .meter {
+      padding: 0.9rem 0 0.15rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .meter-items {
+      padding-left: 1rem;
     }
 
     button {
-      padding: 0.4rem 0.75rem;
+      padding: 0.75rem 1.35rem;
       border: none;
-      border-radius: 8px;
+      border-radius: 10px;
       background: #22c55e;
       color: #fff;
       font-family: inherit;
-      font-size: 0.875rem;
+      font-size: 1rem;
       font-weight: 600;
       cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    button:hover {
+      background: #16a34a;
     }
   </style>
 </head>
 <body>
-  <main>
+  <main class="card">
     <div class="photos">
       <div>1</div>
       <div>2</div>
       <div>3</div>
     </div>
-    <ul>
-      <li>Location: Mandaue</li>
-      <li>Pet Friendly: Yes</li>
-      <li>Maximum Persons: 2</li>
-      <li>Own Meter
-        <ul>
-          <li>Electric: Yes</li>
-          <li>Water: Yes</li>
-        </ul>
-      </li>
-      <li>Parking Lot: Available</li>
-      <li>Width: 100 Sqm</li>
-      <li>Height: 100 Sqm</li>
-    </ul>
+    <div class="details">
+      <div class="row"><span>Location:</span><span>Mandaue</span></div>
+      <div class="row"><span>Pet Friendly:</span><span>Yes</span></div>
+      <div class="row"><span>Maximum Persons:</span><span>2</span></div>
+      <div class="meter">Own Meter</div>
+      <div class="meter-items">
+        <div class="row"><span>Electric:</span><span>Yes</span></div>
+        <div class="row"><span>Water:</span><span>Yes</span></div>
+      </div>
+      <div class="row"><span>Parking Lot:</span><span>Available</span></div>
+      <div class="row"><span>Width:</span><span>100 Sqm</span></div>
+      <div class="row"><span>Height:</span><span>100 Sqm</span></div>
+    </div>
     <button type="button">Called Host</button>
   </main>
 </body>
